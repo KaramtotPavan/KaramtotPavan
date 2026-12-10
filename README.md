@@ -18,7 +18,7 @@ Computer Science undergraduate at **IIIT Lucknow ('27)** targeting **Software De
 | :--- | :--- | :--- |
 | [**ConnectExpress**](https://github.com/KaramtotPavan/ConnectExpress) | Smart multi-leg railway route recommendation & delay-risk analytics platform with graph optimization and Redis caching | `Node.js` `Express` `Next.js` `Python` `Redis` `MongoDB` |
 | [**PrepWise**](https://github.com/KaramtotPavan/PrepWise-Mock-AI-Interview-Application-) | AI-powered mock interview platform with real-time voice interviews, Firebase auth/storage, and automated feedback | `Next.js` `TypeScript` `Firebase` `VAPI.ai` `Tailwind CSS` |
-| [**Collaboration-Service**](https://github.com/KaramtotPavan/Collaboration-Service) | *(Minor)* Real-time collaborative editing microservice using WebSockets, Yjs CRDT, JWT auth, and RabbitMQ | `Java` `Spring Boot` `WebSockets` `RabbitMQ` |
+| [**Collaboration-Service**](https://github.com/KaramtotPavan/Collaboration-Service) |  Real-time collaborative editing microservice using WebSockets, Yjs CRDT, JWT auth, and RabbitMQ | `Java` `Spring Boot` `WebSockets` `RabbitMQ` |
 
 ---
 
